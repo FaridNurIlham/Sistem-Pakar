@@ -1,5 +1,5 @@
 'use strict';
-/* ===== Basis pengetahuan (dari data.pdf) ===== */
+
 const SYM=[
 ['G01','Bercak cekung','Bercak atau luka cekung pada permukaan buah.'],
 ['G02','Bercak cokelat kehitaman','Bercak berwarna cokelat hingga kehitaman.'],
